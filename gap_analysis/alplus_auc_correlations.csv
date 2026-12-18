@@ -1,0 +1,49 @@
+seed,scope,n_cells,metric,label,rho,p,p_method
+42,all 15 cells,15,ALL_mean_AL,new: mean AL+ (TP+FN),0.9928571428571428,2.1681214863293047e-13,scipy t-approx (as thesis)
+42,all 15 cells,15,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9964285714285712,2.4159793199703443e-15,scipy t-approx (as thesis)
+42,all 15 cells,15,TP_mean_AL,thesis: mean AL+ (TP),0.982142857142857,8.15733350897873e-11,scipy t-approx (as thesis)
+42,all 15 cells,15,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9714285714285713,1.6870764886091287e-09,scipy t-approx (as thesis)
+42,"HRF row [0.1,1.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.8999999999999998,0.08333333333333333,exact permutation
+42,"HRF row [0.1,1.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.8999999999999998,0.08333333333333333,exact permutation
+42,"HRF row [0.1,1.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.8999999999999998,0.08333333333333333,exact permutation
+42,"HRF row [0.1,1.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.8999999999999998,0.08333333333333333,exact permutation
+42,"HRF row [1.0,2.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [1.0,2.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [1.0,2.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [1.0,2.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [2.0,3.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [2.0,3.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9999999999999999,0.016666666666666666,exact permutation
+42,"HRF row [2.0,3.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.8999999999999998,0.08333333333333333,exact permutation
+42,"HRF row [2.0,3.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.8999999999999998,0.08333333333333333,exact permutation
+43,all 15 cells,15,ALL_mean_AL,new: mean AL+ (TP+FN),0.982142857142857,8.15733350897873e-11,scipy t-approx (as thesis)
+43,all 15 cells,15,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.982142857142857,8.15733350897873e-11,scipy t-approx (as thesis)
+43,all 15 cells,15,TP_mean_AL,thesis: mean AL+ (TP),0.9642857142857141,7.072303009204256e-09,scipy t-approx (as thesis)
+43,all 15 cells,15,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9714285714285713,1.6870764886091287e-09,scipy t-approx (as thesis)
+43,"HRF row [0.1,1.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [0.1,1.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [0.1,1.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [0.1,1.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [1.0,2.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [1.0,2.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9999999999999999,0.016666666666666666,exact permutation
+43,"HRF row [1.0,2.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.9999999999999999,0.016666666666666666,exact permutation
+43,"HRF row [1.0,2.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9999999999999999,0.016666666666666666,exact permutation
+43,"HRF row [2.0,3.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+43,"HRF row [2.0,3.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [2.0,3.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.8999999999999998,0.08333333333333333,exact permutation
+43,"HRF row [2.0,3.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.8999999999999998,0.08333333333333333,exact permutation
+44,all 15 cells,15,ALL_mean_AL,new: mean AL+ (TP+FN),0.9964285714285712,2.4159793199703443e-15,scipy t-approx (as thesis)
+44,all 15 cells,15,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9892857142857142,2.9989342571550623e-12,scipy t-approx (as thesis)
+44,all 15 cells,15,TP_mean_AL,thesis: mean AL+ (TP),0.9785714285714284,2.64545601239875e-10,scipy t-approx (as thesis)
+44,all 15 cells,15,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9714285714285713,1.6870764886091287e-09,scipy t-approx (as thesis)
+44,"HRF row [0.1,1.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [0.1,1.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [0.1,1.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [0.1,1.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [1.0,2.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [1.0,2.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.8999999999999998,0.08333333333333333,exact permutation
+44,"HRF row [1.0,2.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [1.0,2.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [2.0,3.0]",5,ALL_mean_AL,new: mean AL+ (TP+FN),0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [2.0,3.0]",5,ALL_frac_below_1,new: frac AL+<1 (TP+FN),-0.9999999999999999,0.016666666666666666,exact permutation
+44,"HRF row [2.0,3.0]",5,TP_mean_AL,thesis: mean AL+ (TP),0.8999999999999998,0.08333333333333333,exact permutation
+44,"HRF row [2.0,3.0]",5,TP_frac_below_1,thesis: frac AL+<1 (TP),-0.8999999999999998,0.08333333333333333,exact permutation

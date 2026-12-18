@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------
+# Large or regenerable artifacts are excluded. Everything here can
+# be rebuilt by re-running the notebooks in pipeline order.
+# ---------------------------------------------------------------
+
+# --- PyTorch tensors: synthetic data, model weights, SHAP maps (~5.3 GB) ---
+# hrf/, mayer/, hrf_amplitude/, mayer_amplitude/, composed/, trainable_data/,
+# results_det*/*/best_model.pt, SHAP_MAYER_BASE_LINE_det*/*/shap_results.pt
+*.pt
+
+# ...but keep the small files needed to reproduce and check the results:
+# the fixed recording-level split (SPLIT_SEED = 42) ...
+!splits/*/train_val_test_split.pt
+# ... and the per-model test predictions and training logs (~170 KB each)
+!results_det*/*/test_results.pt
+!results_det*/*/training_log.pt
+
+# --- Cached intermediate arrays from the deletion tests ---
+*.npz
+
+# --- Outdated per-window CSVs inside the SHAP folders (older column format,
+#     superseded by localization_metrics_det_{1,2,3}/, not read by any code) ---
+SHAP_MAYER_BASE_LINE_det*/*/localization_metrics.csv
+
+# --- Archives and logs ---
+*.zip
+*.log
+
+# --- Python / Jupyter / editor clutter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.virtual_documents/
+.vscode/
+.idea/
+.DS_Store
+.env
